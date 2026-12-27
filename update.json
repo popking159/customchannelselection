@@ -1,0 +1,5 @@
+{
+    "version": "2.2.0",
+    "changelog": "- Universal Pure-Python package (all architectures, Python 3)\n- Added Media Data Folder setting for poster, backdrop, logo, imovie, cast & company metadata\n- Updated all CSS renderers and plugin screens to respond dynamically to the configured metadata location",
+    "script_url": "https://raw.githubusercontent.com/popking159/customchannelselection/main/myinstaller.sh"
+}
