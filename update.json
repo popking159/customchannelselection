@@ -1,5 +1,7 @@
 {
-    "version": "2.2.0",
-    "changelog": "- Universal Pure-Python package (all architectures, Python 3)\n- Added Media Data Folder setting for poster, backdrop, logo, imovie, cast & company metadata\n- Updated all CSS renderers and plugin screens to respond dynamically to the configured metadata location",
-    "script_url": "https://raw.githubusercontent.com/popking159/customchannelselection/main/myinstaller.sh"
+    "version": "2.3.0",
+    "changelog": "- Bumped version to 2.3.0\n- Python 3.15 support (validated across Python 3.12 - 3.15; replaced deprecated codecs.open() calls)\n- Removed legacy .ipk files from the repository (installer now fetches exclusively from GitHub Releases)\n- Automated GitHub Actions CI/CD workflow & GitHub Releases with SHA-256 checksums\n- Universal pure-Python package (Architecture: all — no .so compilation or toolchains required)\n- Configurable Media Data Folder setting (data_path) with dynamic renderer & plugin path resolution",
+    "script_url": "https://raw.githubusercontent.com/popking159/customchannelselection/main/myinstaller.sh",
+    "release_url": "https://github.com/popking159/customchannelselection/releases/latest",
+    "download_url": "https://github.com/popking159/customchannelselection/releases/latest/download/enigma2-plugin-extensions-customchannelselection_all.ipk"
 }
